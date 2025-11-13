@@ -1,0 +1,8 @@
+Machine learning is a subset of artificial intelligence (AI) that focuses on the development of algorithms and statistical models that enable computers to perform specific tasks without explicit instructions. Instead, these systems learn from and make predictions or decisions based on data. Machine learning can be broadly categorized into three types: supervised learning, where the model is trained on labeled data; unsupervised learning, which involves finding patterns in unlabeled data; and reinforcement learning, where an agent learns to make decisions by receiving rewards or penalties.
+
+     Types of Machine Learning:
+      - Supervised Learning
+      - Unsupervised Learning
+      - Reinforcement Learning  
+
+      Common applications of machine learning include image and speech recognition, natural language processing, recommendation systems, and predictive analytics. The effectiveness of machine learning models depends on the quality and quantity of the training data, as well as the choice of algorithms and hyperparameters.
